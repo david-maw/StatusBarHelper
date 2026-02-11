@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:DivStart"
+             x:Class="DivStart.InitializationPage"
+             Title="InitializationPage"
+             Shell.FlyoutBehavior="Disabled"
+             Shell.NavBarIsVisible="False"
+             Shell.TabBarIsVisible="False"
+             BackgroundColor="Red">
+    
+    <ContentPage.Behaviors>
+        <local:StatusBarPageBehavior IsVisible="False"/>
+    </ContentPage.Behaviors>
+
+    <!--Because NavBarIsVisible is false the app will switch to full screen so the status bar background will be forced to transparent-->
+    <Grid RowDefinitions="Auto,*" RowSpacing="20" Padding="20" >
+        <Image
+                Source="divisibillfg.svg"
+                WidthRequest="200"
+                HeightRequest="200"
+				BackgroundColor ="Red"
+                HorizontalOptions="Center" />
+
+		<ScrollView x:Name="sv" Grid.Row="1">
+            <Label x:Name="InfoBox" VerticalOptions="Fill" LineBreakMode="WordWrap">
+                <Label.Text>
+                    Static first line
+                </Label.Text>
+            </Label>
+        </ScrollView>
+    </Grid>
+</ContentPage>

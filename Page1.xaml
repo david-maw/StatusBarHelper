@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:DivStart"
+             x:Class="DivStart.Page1"
+             Title="Page1"
+             BackgroundColor="PaleGreen">
+
+    <ContentPage.Behaviors>
+        <local:StatusBarPageBehavior IsVisible="true" DarkIcons="False"/>
+    </ContentPage.Behaviors>
+
+    <StackLayout>
+        <Label Text="Welcome to Page1"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+    </StackLayout>
+</ContentPage>

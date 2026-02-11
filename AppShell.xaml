@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:pages ="clr-namespace:DivStart"
+             x:Class="DivStart.AppShell"
+             Title="RootPage"
+             BackgroundColor="Gray">
+    <TabBar>
+        <ShellContent Title="Initialization Page" ContentTemplate="{DataTemplate pages:InitializationPage}" Route="InitializationPage"/>
+    </TabBar>
+    <ShellContent Title="Page 1" ContentTemplate="{DataTemplate pages:Page1}" Route="Page1"/>
+    <ShellContent Title="Page 2" ContentTemplate="{DataTemplate pages:Page2}" Route="Page2"/>
+    <MenuItem     Text ="Go to InitializationPage" Clicked="OnGo"/>
+</Shell>
